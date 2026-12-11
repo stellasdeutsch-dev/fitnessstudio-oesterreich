@@ -562,6 +562,97 @@ footer a:hover{color:var(--cyan)}
   *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
   .snow{display:none}
 }
+
+[hidden]{display:none !important}
+.so-bins{max-width:680px;margin:0 auto}
+/* comic strip */
+.strip{display:grid;gap:12px;margin:8px 0 18px}
+@media (min-width:600px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sp{margin:0;display:grid;grid-template-columns:108px minmax(0,1fr);gap:12px;align-items:center;background:var(--ice-2);border:2px solid var(--ink);border-radius:22px;padding:12px 14px 12px 8px;transition:transform .2s,background .2s}
+.sp:hover{transform:translateY(-3px);background:var(--ice)}
+.sp svg{width:100%;height:auto;display:block;overflow:visible}
+@media (min-width:600px){.sp{grid-template-columns:1fr;padding:14px}.sp svg{max-width:200px;margin:0 auto}}
+.sp figcaption{font-size:15px;line-height:1.45}
+.sp figcaption b{color:var(--blue)}
+.svt{font-family:var(--f-c);font-weight:700}.svd{font-family:var(--f-d);font-weight:800}
+/* merge plates */
+.merge{margin-top:22px;background:#fff;border-radius:24px;border:2px solid var(--ink);padding:20px}
+.merge .h3 b{color:var(--blue)}
+.mg-stage{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(5px,1.6vw,14px);padding:18px 0;margin:4px 0 10px}
+.mg-bar{position:absolute;left:2%;right:2%;top:50%;height:10px;margin-top:-5px;border-radius:5px;background:#cfd8de}
+.mg-p{position:relative;display:flex;align-items:center;justify-content:center;flex:none;width:clamp(56px,15vw,96px);height:clamp(56px,15vw,96px);border-radius:50%;background:var(--ink);color:#fff;font:700 clamp(19px,5vw,30px)/1 var(--f-c);box-shadow:inset 0 0 0 6px #2f3438}
+.mg-r{width:clamp(68px,18vw,112px);height:clamp(68px,18vw,112px);background:var(--blue);box-shadow:inset 0 0 0 7px rgba(255,255,255,.22)}
+.mg-r[data-k="n"]{background:var(--n)}.mg-r[data-k="f"]{background:var(--f)}.mg-r[data-k="m"]{background:var(--m)}
+.mg-op{position:relative;flex:none;display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--ink);font:800 16px/1 var(--f-d)}
+.mg-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.mg-btns .opt[aria-pressed="true"],.cal-btns .opt[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* rep counter */
+.reps{margin-top:22px;background:var(--ink);color:#fff;border-radius:26px;padding:20px;display:grid;gap:16px}
+@media (min-width:760px){.reps{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;padding:28px}}
+.reps .h3 b{color:var(--cyan)}
+.reps p{color:#c8d2da;margin:0}
+.rp-box{display:flex;align-items:center;justify-content:center;gap:14px}
+.rp-man{width:112px;height:auto;flex:none;overflow:visible}
+.rp-count{display:flex;flex-direction:column;align-items:center;min-width:124px;text-align:center}
+.rp-n{font-size:64px;color:var(--cyan);line-height:1;display:block}
+.rp-w{font:700 26px/1.1 var(--f-c);margin-top:6px}
+.rp-ru{font-size:14px;color:#9aa7b1}
+.rp-dots,.rp-row{grid-column:1/-1}
+.rp-dots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.rp-dots i{display:block;height:10px;border-radius:5px;background:#2c3034;transition:background .25s}
+.rp-dots i.on{background:var(--cyan)}
+.rp-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.rp-set{font:700 18px/1.2 var(--f-c)}.rp-set b{color:var(--cyan)}
+/* sorter */
+.sorter{margin-top:22px;background:#fff;border-radius:24px;border:2px solid var(--ink);padding:20px}
+.sorter .h3 b,.sorter p b{color:var(--blue)}
+.so-card{position:relative;z-index:2;display:flex;align-items:center;gap:12px;max-width:440px;margin:14px auto;background:var(--ice-2);border:2px solid var(--ink);border-radius:18px;padding:14px 16px;transition:border-color .2s}
+.so-card.bad{border-color:var(--red)}
+.so-w{display:block;font:700 26px/1.1 var(--f-c)}.so-ru{font-size:14px;color:var(--mute)}
+.so-n{margin-left:auto;font:800 14px/1 var(--f-d);color:var(--blue);flex:none}
+.so-bins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.so-bin{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:150px;padding:16px 26px 16px 14px;border-radius:20px 20px 10px 10px;color:#fff;text-align:left;transition:transform .2s,background .2s}
+.so-bin::after{content:"";position:absolute;right:11px;top:50%;width:6px;height:34px;margin-top:-17px;border-radius:3px;background:rgba(255,255,255,.5)}
+.so-bin:disabled{cursor:default}
+.sb-bin{background:var(--blue)}.sb-bin:hover:not(:disabled){background:var(--blue-d);transform:translateY(-2px)}
+.sb-habe{background:var(--ink)}.sb-habe:hover:not(:disabled){background:#2a2e32;transform:translateY(-2px)}
+.so-lbl{display:inline-flex;align-items:center;gap:8px;font:700 22px/1 var(--f-c)}.so-lbl b{color:var(--cyan)}
+.so-cnt{font-size:28px;line-height:1}
+.so-list{display:flex;flex-wrap:wrap;gap:4px}
+.so-list span{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:99px;padding:3px 8px}
+.so-why{min-height:1.5em;margin:12px 0 0;font-weight:700}
+.so-why.bad{color:var(--red)}
+/* contract calendar */
+.cal{margin-top:18px;background:#17191b;border:1px solid #2c3034;border-radius:24px;padding:20px}
+.cal .h3 b{color:var(--cyan)}.cal p{color:#c8d2da}
+.cal-yr{display:grid;gap:8px;margin-top:14px}
+.cal-y{font:700 16px/1 var(--f-c);color:#9aa7b1}
+.cal-m{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 6px}
+@media (min-width:760px){.cal-m{grid-template-columns:repeat(12,minmax(0,1fr))}}
+.cm{position:relative;display:flex;align-items:center;justify-content:center;height:46px;border-radius:12px;background:#2c3034;color:#fff;font:700 15px/1 var(--f-c);transition:background .3s,color .3s}
+.cm.on{background:var(--blue)}.cm.ok{background:var(--cyan);color:var(--ink)}.cm.late{background:var(--red)}
+.cm.fr{outline:2px dashed var(--red);outline-offset:2px}
+.env{position:absolute;top:-10px;right:-6px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--red);display:flex;align-items:center;justify-content:center;border:2px solid var(--ink)}
+.env .ic{font-size:14px}
+.cal-q{font-weight:800;color:#fff !important;margin:16px 0 8px}
+.cal-btns{display:flex;flex-wrap:wrap;gap:8px}
+.cal-res{margin-top:14px}
+.cal-note{font-size:14px;margin:12px 0 0}
+/* streak scene */
+.stk{display:grid;gap:12px;margin:18px 0}
+@media (min-width:760px){.stk{grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr);align-items:center}}
+.stk-app{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.stk-fl{font-size:46px;color:var(--red)}
+.stk-n{font-size:46px}
+.stk-app span{font-weight:700}
+.stk-h{color:var(--red);letter-spacing:4px;font-size:18px}
+.stk-vs{justify-self:center;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;font:700 20px/1 var(--f-c)}
+.stk-gym{background:var(--blue);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.stk-b{max-width:88%;padding:12px 14px;border-radius:18px;font-weight:700}
+.stk-b.them{align-self:flex-start;background:#fff;color:var(--ink);border-bottom-left-radius:6px}
+.stk-b.me{align-self:flex-end;display:flex;gap:6px;background:var(--ink);border-bottom-right-radius:6px;padding:16px 18px}
+.stk-b.me i{display:block;width:9px;height:9px;border-radius:50%;background:#fff}
+.stk-cap{color:#fff;font-weight:700;font-size:15px;margin:0}
 </style>
 
 </head>
@@ -688,10 +779,12 @@ footer a:hover{color:var(--cyan)}
   <div class="wrap story">
     <div class="storytext">
       <h2 class="t">Как я записался <b>в спортзал</b></h2>
-      <p>Вена. Январь. Я решил, что <b lang="de">heuer</b> точно накачаюсь. <span lang="de">Heuer</span> по-австрийски “в этом году”. Тогда я этого не знал. Я много чего не знал.</p>
-      <p>Захожу. Девушка на ресепшн говорит “Grüß Gott”. Думаю, ладно. Бога приветствуют, я тоже за.</p>
-      <p>Потом пришёл тренер. Тренер сказал “Servus”, “Passt” и “Baba”. Я решил, что это три упражнения. Кивал на все три.</p>
-      <p>Через час я ушёл. С <span lang="de">Muskelkater</span>, без полотенца и с договором на два года. Договор я, кстати, не читал.</p>
+      <div class="strip">
+        <figure class="sp"><svg viewBox="0 0 160 120" aria-hidden="true"><g class="sp-snow" fill="#5ce1f0"><circle cx="16" cy="30" r="4"/><circle cx="144" cy="22" r="3"/><circle cx="148" cy="80" r="4"/><circle cx="12" cy="92" r="3"/></g><g class="sp-cal"><rect x="34" y="16" width="92" height="96" rx="12" fill="#fff" stroke="#0b0b0b" stroke-width="4"/><path d="M34 28a12 12 0 0 1 12-12h68a12 12 0 0 1 12 12v12H34z" fill="#e8232b" stroke="#0b0b0b" stroke-width="4"/><text x="80" y="35" text-anchor="middle" class="svt" font-size="15" fill="#fff">Jänner</text><text x="80" y="94" text-anchor="middle" class="svd" font-size="44" fill="#2448e6">1</text></g><rect x="50" y="6" width="8" height="18" rx="4" fill="#0b0b0b"/><rect x="102" y="6" width="8" height="18" rx="4" fill="#0b0b0b"/></svg><figcaption><b>Вена. Январь.</b> Я решил, что <b lang="de">heuer</b> точно накачаюсь. <span lang="de">Heuer</span> по-австрийски “в этом году”. Тогда я этого не знал. Я много чего не знал.</figcaption></figure>
+        <figure class="sp"><svg viewBox="0 0 160 120" aria-hidden="true"><text class="sp-q svd" x="10" y="44" font-size="24" fill="#e8232b">?!</text><circle cx="58" cy="54" r="14" fill="#0b0b0b"/><path d="M34 80q24-26 48 0" fill="#0b0b0b"/><rect x="12" y="76" width="136" height="38" rx="8" fill="#2448e6" stroke="#0b0b0b" stroke-width="4"/><g class="sp-b1"><rect x="76" y="10" width="78" height="34" rx="12" fill="#fff" stroke="#0b0b0b" stroke-width="3"/><path d="M88 43l-8 11 16-11" fill="#fff" stroke="#0b0b0b" stroke-width="3" stroke-linejoin="round"/><text x="115" y="32" text-anchor="middle" class="svt" font-size="14" fill="#0b0b0b">Grüß Gott!</text></g></svg><figcaption><b>Ресепшн.</b> Девушка говорит “Grüß Gott”. Думаю, ладно. Бога приветствуют, я тоже за.</figcaption></figure>
+        <figure class="sp"><svg viewBox="0 0 160 120" aria-hidden="true"><g class="sp-b"><rect x="6" y="8" width="72" height="28" rx="10" fill="#2448e6"/><text x="42" y="27" text-anchor="middle" class="svt" font-size="14" fill="#fff">Servus</text></g><g class="sp-b"><rect x="44" y="46" width="72" height="28" rx="10" fill="#2448e6"/><text x="80" y="65" text-anchor="middle" class="svt" font-size="14" fill="#fff">Passt</text></g><g class="sp-b"><rect x="82" y="84" width="72" height="28" rx="10" fill="#2448e6"/><text x="118" y="103" text-anchor="middle" class="svt" font-size="14" fill="#fff">Baba</text></g><text class="sp-x svd" x="112" y="32" font-size="22" fill="#e8232b">×3</text><text class="sp-x svd" x="10" y="100" font-size="18" fill="#0b0b0b">?</text></svg><figcaption><b>Тренер.</b> Сказал “Servus”, “Passt” и “Baba”. Я решил, что это три упражнения. Кивал на все три.</figcaption></figure>
+        <figure class="sp"><svg viewBox="0 0 160 120" aria-hidden="true"><g><circle cx="44" cy="56" r="32" fill="#fff" stroke="#0b0b0b" stroke-width="4"/><path class="sp-hand" d="M44 56V34" stroke="#e8232b" stroke-width="5" stroke-linecap="round"/><path d="M44 56h14" stroke="#0b0b0b" stroke-width="4" stroke-linecap="round"/><circle cx="44" cy="56" r="4" fill="#0b0b0b"/></g><g transform="rotate(6 120 58)"><rect x="92" y="20" width="56" height="76" rx="8" fill="#fff" stroke="#0b0b0b" stroke-width="4"/><path d="M102 34h36M102 44h28M102 84h20" stroke="#0b0b0b" stroke-width="3" stroke-linecap="round"/></g><g class="sp-stamp"><g transform="rotate(-12 121 62)"><rect x="92" y="50" width="60" height="24" rx="6" fill="#fff" stroke="#e8232b" stroke-width="3"/><text x="122" y="67" text-anchor="middle" class="svt" font-size="13" fill="#e8232b">2 Jahre</text></g></g><path class="sp-bolt" d="M72 86l-12 16h11l-7 14 20-21h-11l7-9z" fill="#5ce1f0" stroke="#0b0b0b" stroke-width="2.5" stroke-linejoin="round"/></svg><figcaption><b>Через час</b> я ушёл. С <span lang="de">Muskelkater</span>, без полотенца и с договором на два года. Договор я, кстати, не читал.</figcaption></figure>
+      </div>
       <p>Потратил два года и немного евро. Расскажу, как этот день прошёл бы, если бы я знал немецкий для зала. Чтобы вы свои евро не теряли.</p>
       <div class="legend" aria-label="Цвета на всём сайте">
         <span><b class="k-m">der</b> мужской</span><span><b class="k-f">die</b> женский</span><span><b class="k-n">das</b> средний</span><span><b class="k-p">die</b> мн. число</span><span><b class="k-v">глагол</b></span><span><b class="k-e">окончание</b></span><span><b class="k-a">Akk</b> куда?</span><span><b class="k-d">Dat</b> где?</span>
@@ -844,6 +937,21 @@ footer a:hover{color:var(--cyan)}
       <div class="st"><span class="sn">3</span><h3 class="h3">Как образуется</h3><p>Спроси себя: куда или где? Дальше меняется только артикль. Слово остаётся как было.</p></div>
     </div>
 
+    <div class="merge" id="merge">
+      <h3 class="h3">Предлог и артикль <b>слипаются</b></h3>
+      <p class="mute" style="margin:0">Как два блина на одном грифе. Нажми на пару и посмотри.</p>
+      <div class="mg-stage" aria-hidden="true"><span class="mg-bar"></span><span class="mg-p mg-a" lang="de">in</span><span class="mg-op">+</span><span class="mg-p mg-b" lang="de">das</span><span class="mg-op">=</span><span class="mg-p mg-r" data-k="n" lang="de">ins</span></div>
+      <div class="ex mg-ex"><button class="say" type="button" data-say="Ich gehe ins Studio." aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de" id="mgDe">Ich gehe <b class="k-n">ins</b> Studio.</p><p class="ru" id="mgRu">Я иду в студию.</p></div></div>
+      <div class="mg-btns" role="group" aria-label="Пары предлог и артикль">
+        <button class="opt" type="button" aria-pressed="true" data-a="in" data-b="das" data-r="ins" data-k="n" data-de="Ich gehe ins Studio." data-ru="Я иду в студию.">in + das</button>
+        <button class="opt" type="button" aria-pressed="false" data-a="in" data-b="dem" data-r="im" data-k="m" data-de="Ich bin im Kurs." data-ru="Я на занятии.">in + dem</button>
+        <button class="opt" type="button" aria-pressed="false" data-a="zu" data-b="dem" data-r="zum" data-k="n" data-de="Ich gehe zum Training." data-ru="Я иду на тренировку.">zu + dem</button>
+        <button class="opt" type="button" aria-pressed="false" data-a="zu" data-b="der" data-r="zur" data-k="f" data-de="Ich gehe zur Rezeption." data-ru="Я иду на ресепшн.">zu + der</button>
+        <button class="opt" type="button" aria-pressed="false" data-a="bei" data-b="dem" data-r="beim" data-k="n" data-de="Ich bin beim Training." data-ru="Я на тренировке.">bei + dem</button>
+        <button class="opt" type="button" aria-pressed="false" data-a="auf" data-b="das" data-r="aufs" data-k="n" data-de="Ich steige aufs Laufband." data-ru="Я встаю на беговую дорожку.">auf + das</button>
+      </div>
+    </div>
+
     <div class="caselbl" style="margin-top:26px" aria-hidden="true"><span data-c="0" class="on">Nominativ</span><span data-c="1">Akkusativ, куда?</span><span data-c="2">Dativ, где?</span></div>
     <div class="cases" id="cases">
       <div class="case"><small>Kurs</small><b class="big k-m flipw" data-c0="der" data-c1="den" data-c2="dem">der</b><small lang="de">der Kurs</small></div>
@@ -889,6 +997,18 @@ footer a:hover{color:var(--cyan)}
       <div class="ex"><button class="say" type="button" data-say="Kannst du mich kurz sichern?" aria-label="Послушать по-немецки"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de">Kannst du mich kurz <b class="k-v">sichern</b>?</p><p class="ru">Подстрахуешь меня?</p></div></div>
       <div class="ex"><button class="say" type="button" data-say="Brauchst du die Hantel noch?" aria-label="Послушать по-немецки"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de">Brauchst du <b class="k-f">die</b> Hantel noch?</p><p class="ru">Тебе ещё нужна гантель?</p></div></div>
       <div class="ex"><button class="say" type="button" data-say="Ich bin gleich fertig." aria-label="Послушать по-немецки"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de">Ich bin gleich fertig.</p><p class="ru">Я почти закончил.</p></div></div>
+    </div>
+    <div class="reps" id="reps">
+      <div>
+        <h3 class="h3">Тренер считает <b>по-немецки</b></h3>
+        <p>Если ты не знаешь, что после <span lang="de">elf</span> идёт <span lang="de">zwölf</span>, ты делаешь лишний повтор. Жми кнопку и считай вместе с ним.</p>
+      </div>
+      <div class="rp-box">
+        <svg class="rp-man" viewBox="0 0 140 160" aria-hidden="true"><path d="M10 152h120" stroke="#2c3034" stroke-width="6" stroke-linecap="round"/><circle cx="58" cy="24" r="15" fill="#fff"/><path d="M58 42v58M58 100l-14 48M58 100l14 48" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M58 50l4 36" stroke="#fff" stroke-width="10" stroke-linecap="round"/><g class="rp-arm"><path d="M62 86h34" stroke="#fff" stroke-width="10" stroke-linecap="round"/><rect x="92" y="72" width="9" height="28" rx="3" fill="#5ce1f0"/><rect x="106" y="72" width="9" height="28" rx="3" fill="#5ce1f0"/><rect x="96" y="84" width="16" height="4" fill="#5ce1f0"/></g></svg>
+        <div class="rp-count" aria-live="polite"><span class="num rp-n">0</span><span class="rp-w" lang="de">Los!</span><span class="rp-ru">Поехали!</span></div>
+      </div>
+      <div class="rp-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="rp-row"><button class="btn red rp-go" type="button"><svg class="ic"><use href="#i-dumbbell"/></svg><span>Ещё повтор</span></button><span class="rp-set" lang="de">Satz <b>1</b> von 3</span></div>
     </div>
     <div class="mini" data-build data-answer="Wie viele Sätze hast du noch?">
       <p class="q">Собери фразу: “Сколько подходов тебе ещё?”<small>Нажимай на слова по порядку. Ошибся, нажми на слово ещё раз.</small></p>
@@ -984,6 +1104,18 @@ footer a:hover{color:var(--cyan)}
       </tbody>
     </table>
     <p class="mute" style="font-size:14px;font-weight:600">В таблице форма для er/sie: <span lang="de">hat, ist</span>. Для “я”: <span lang="de">habe, bin</span>. Слушаешь фразу с “ich”.</p>
+    <div class="sorter" id="sorter">
+      <h3 class="h3"><b>bin</b> или <b>habe</b>: разложи по шкафчикам</h3>
+      <p class="mute" style="margin:0">Глагол про перемещение кидай в <b lang="de">bin</b>. Всё остальное в <b lang="de">habe</b>. Нажми на нужный шкафчик.</p>
+      <div class="so-card"><button class="say so-say" type="button" data-say="laufen" aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><b class="so-w" lang="de">laufen</b><span class="so-ru">бегать</span></div><span class="so-n">1/10</span></div>
+      <div class="so-bins">
+        <button class="so-bin sb-bin" type="button" data-v="s" aria-label="В шкафчик bin"><span class="so-lbl"><svg class="ic"><use href="#i-footprints"/></svg><b lang="de">bin</b></span><span class="num so-cnt">0</span><span class="so-list" lang="de"></span></button>
+        <button class="so-bin sb-habe" type="button" data-v="h" aria-label="В шкафчик habe"><span class="so-lbl"><svg class="ic"><use href="#i-dumbbell"/></svg><b lang="de">habe</b></span><span class="num so-cnt">0</span><span class="so-list" lang="de"></span></button>
+      </div>
+      <p class="so-why" aria-live="polite"></p>
+      <div class="brow" hidden><button class="sbtn so-again" type="button"><svg class="ic"><use href="#i-rotate-ccw"/></svg>Ещё раз</button></div>
+    </div>
+
     <div class="steps6" style="margin-top:16px">
       <div class="st bad"><span class="sn">4</span><h3 class="h3">Где ошибаемся</h3><p><span class="wrong" lang="de">Ich habe gelaufen</span>. Бег это перемещение, значит <span lang="de">bin gelaufen</span>. И <span class="wrong" lang="de">getrainiert</span>: глаголы на <span lang="de">-ieren</span> живут без <span lang="de">ge-</span>. <span lang="de">trainiert, ausprobiert</span>.</p></div>
       <div class="st"><span class="sn">5</span><h3 class="h3">Исключения</h3><p>Австрия: <span lang="de">sitzen, stehen, liegen</span> идут с <span lang="de">sein</span>. <span lang="de">Ich <b class="k-v">bin</b> am Rudergerät gesessen</span> (сидел на гребном тренажёре). В Германии скажут <span lang="de">habe gesessen</span>.</p></div>
@@ -1009,6 +1141,16 @@ footer a:hover{color:var(--cyan)}
       <div class="vw"><b lang="de">schriftlich</b><span>письменно</span></div>
       <div class="vw"><b lang="de">sich automatisch verlängern</b><span>продлеваться автоматически</span></div>
       <div class="vw"><b lang="de">zum nächstmöglichen Termin</b><span>к ближайшей возможной дате</span></div>
+    </div>
+    <div class="cal" id="cal">
+      <h3 class="h3">Договор на год: <b>где ловушка</b></h3>
+      <p>Простой пример: <span lang="de">Mindestlaufzeit</span> 12 месяцев, <span lang="de">Kündigungsfrist</span> 1 месяц. Красная рамка это последний месяц. Письмо должно прийти до него. В твоём договоре цифры могут быть другие, читай свои.</p>
+      <div class="cal-yr"><span class="cal-y">1. Jahr</span><div class="cal-m"><span class="cm" lang="de">Jän</span><span class="cm" lang="de">Feb</span><span class="cm" lang="de">Mär</span><span class="cm" lang="de">Apr</span><span class="cm" lang="de">Mai</span><span class="cm" lang="de">Jun</span><span class="cm" lang="de">Jul</span><span class="cm" lang="de">Aug</span><span class="cm" lang="de">Sep</span><span class="cm" lang="de">Okt</span><span class="cm" lang="de">Nov</span><span class="cm fr" lang="de">Dez</span></div></div>
+      <div class="cal-yr cal-next" hidden><span class="cal-y">2. Jahr, ungeplant</span><div class="cal-m"><span class="cm" lang="de">Jän</span><span class="cm" lang="de">Feb</span><span class="cm" lang="de">Mär</span><span class="cm" lang="de">Apr</span><span class="cm" lang="de">Mai</span><span class="cm" lang="de">Jun</span><span class="cm" lang="de">Jul</span><span class="cm" lang="de">Aug</span><span class="cm" lang="de">Sep</span><span class="cm" lang="de">Okt</span><span class="cm" lang="de">Nov</span><span class="cm" lang="de">Dez</span></div></div>
+      <p class="cal-q">Когда отправляешь <span lang="de">Kündigung</span>?</p>
+      <div class="cal-btns" role="group" aria-label="Месяц отправки письма"><button class="opt" type="button" aria-pressed="false" data-m="9"><svg class="ic"><use href="#i-mail"/></svg><span lang="de">im Oktober</span></button><button class="opt" type="button" aria-pressed="false" data-m="11"><svg class="ic"><use href="#i-mail"/></svg><span lang="de">im Dezember</span></button></div>
+      <div class="ex cal-res" hidden><button class="say" type="button" data-say="" aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de"></p><p class="ru"></p></div></div>
+      <p class="cal-note mute"><span lang="de">Jän</span> это <span lang="de">Jänner</span>, январь по-австрийски. В австрийском договоре будет именно он.</p>
     </div>
     <div class="exs two" style="margin-top:16px">
       <div class="ex"><button class="say" type="button" data-say="Wie lange ist die Mindestlaufzeit?" aria-label="Послушать по-немецки"><svg class="ic"><use href="#i-volume-2"/></svg></button><div><p class="de" lang="de">Wie lange ist <b class="k-f">die</b> Mindestlaufzeit?</p><p class="ru">Какой минимальный срок договора?</p></div></div>
@@ -1083,6 +1225,11 @@ footer a:hover{color:var(--cyan)}
     <h2 class="t">Стрик горит. <b>У тренажёра тишина</b></h2>
     <p class="lead">В приложении у тебя стрик двести дней. Огонёк горит, сердечки целы. Потом мужик у жима спрашивает “Wie viele Sätze hast du noch?”, и ты делаешь вид, что считаешь подходы.</p>
     <p class="lead">Стрик есть. Фразы для жизни нет. Приложение учило слово “яблоко”. Подход к тренажёру оно не учило.</p>
+    <div class="stk" aria-hidden="true">
+      <div class="stk-app"><svg class="ic stk-fl"><use href="#i-flame"/></svg><span class="num stk-n">200</span><span>дней подряд в приложении</span><span class="stk-h">♥♥♥</span></div>
+      <div class="stk-vs">vs</div>
+      <div class="stk-gym"><div class="stk-b them" lang="de">Wie viele Sätze hast du noch?</div><div class="stk-b me"><i></i><i></i><i></i></div><p class="stk-cap">Ты у жима. Стрик тут не помогает.</p></div>
+    </div>
     <p class="lead">Поэтому я собрал Stellas. Немецкий там разобран, как в этом гайде: ситуация, слова, грамматика, упражнения. И спортзал там тоже есть. Ситуация “В спортзале” в A0–A2, темы “Виды спорта”, “Профессиональный спорт” и “Здоровье” в B1–C1.</p>
     <div class="bridge">Эту тему ты прошёл минут за <span class="num">20</span>. На платформе так разобраны все <span class="num">340+</span>.</div>
 
@@ -1149,7 +1296,7 @@ footer a:hover{color:var(--cyan)}
       <div class="wh"><svg class="ic"><use href="#i-file-pen"/></svg><p><b>Goethe A1 (Start Deutsch 1), Schreiben Teil 1.</b> Анкета: друг записывается в фитнес-студию.</p></div>
       <div class="wh"><svg class="ic"><use href="#i-mail"/></svg><p><b>telc B1, Sprachbausteine Teil 1.</b> Письмо о расторжении договора с фитнес-студией. Да, та самая Kündigung.</p></div>
       <div class="wh"><svg class="ic"><use href="#i-ear"/></svg><p><b>ÖSD A2, Hören Aufgabe 3.</b> Опрос про обеденный перерыв: один тренируется в студии рядом с офисом.</p></div>
-      <div class="wh"><svg class="ic"><use href="#i-pen-line"/></svg><p><b>ÖSD C1, Schreiben Aufgabe 1.</b> Письмо фитнес-клубу в Граце.</p></div>
+      <div class="wh"><svg class="ic"><use href="#i-file-pen"/></svg><p><b>ÖSD C1, Schreiben Aufgabe 1.</b> Письмо фитнес-клубу в Граце.</p></div>
     </div>
 
     <div class="clipbox">
@@ -1278,6 +1425,191 @@ function gymInit(){
     for(var k in vars) v[k] = vars[k];
     G.from(els, v);
   }
+
+
+  /* comic strip */
+  var strip = $('.strip');
+  if(strip && M){
+    var sps = $$('.sp', strip); sps.forEach(function(e){ e.style.transition = 'none'; });
+    var stl = G.timeline({scrollTrigger:{trigger:strip, start:'top 82%', once:true}});
+    stl.from(sps, {y:40, opacity:0, rotation:function(i){ return i % 2 ? 3 : -3; }, duration:.6, stagger:.16, ease:'back.out(1.5)', clearProps:'transform,opacity,transition'})
+       .from('.sp-cal', {rotationX:-90, transformOrigin:'50% 0%', duration:.6, ease:'back.out(1.6)'}, .2)
+       .from('.sp-snow circle', {y:-20, opacity:0, duration:.5, stagger:.08}, .3)
+       .from('.sp-b1', {scale:0, transformOrigin:'0% 100%', duration:.45, ease:'back.out(2.2)'}, .5)
+       .from('.sp-q', {scale:0, transformOrigin:'50% 50%', duration:.3, ease:'back.out(3)'}, .8)
+       .from('.sp-b', {x:-30, opacity:0, duration:.35, stagger:.18, ease:'power2.out'}, .7)
+       .from('.sp-x', {scale:0, transformOrigin:'50% 50%', duration:.35, stagger:.1, ease:'back.out(3)'}, 1.2)
+       .from('.sp-hand', {rotation:-300, svgOrigin:'44 56', duration:1, ease:'power2.out'}, .9)
+       .from('.sp-stamp', {scale:2.4, opacity:0, transformOrigin:'50% 50%', duration:.35, ease:'power3.in'}, 1.5);
+    G.to('.sp-bolt', {opacity:.25, duration:.18, repeat:-1, yoyo:true, repeatDelay:1.2, ease:'steps(1)'});
+  }
+
+  /* merge plates */
+  var mg = $('#merge');
+  if(mg){
+    var mA = $('.mg-a', mg), mB = $('.mg-b', mg), mR = $('.mg-r', mg), mDe = $('#mgDe'), mRu = $('#mgRu'), mSay = $('.mg-ex .say', mg), mBtns = $$('.mg-btns .opt', mg), mTl = null;
+    function mgPlay(){
+      if(!M) return;
+      if(mTl) mTl.kill();
+      G.set([mA, mB, mR], {clearProps:'transform,opacity'});
+      var rr = mR.getBoundingClientRect(), ra = mA.getBoundingClientRect(), rb = mB.getBoundingClientRect();
+      var cx = rr.left + rr.width / 2;
+      mTl = G.timeline();
+      mTl.set(mR, {scale:0})
+         .from([mA, mB], {scale:0, duration:.35, stagger:.1, ease:'back.out(2)'})
+         .to(mA, {x:cx - (ra.left + ra.width / 2), scale:.45, opacity:0, duration:.55, ease:'power3.in'}, '+=.3')
+         .to(mB, {x:cx - (rb.left + rb.width / 2), scale:.45, opacity:0, duration:.5, ease:'power3.in'}, '<.05')
+         .to(mR, {scale:1, rotation:360, duration:.65, ease:'back.out(2)'}, '-=.1')
+         .set(mR, {rotation:0})
+         .to([mA, mB], {x:0, scale:1, opacity:1, duration:.4, ease:'power2.out'}, '+=.4');
+    }
+    function mgSel(b){
+      mBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+      var r = b.dataset.r, k = b.dataset.k;
+      mA.textContent = b.dataset.a; mB.textContent = b.dataset.b; mR.textContent = r; mR.setAttribute('data-k', k);
+      mDe.innerHTML = b.dataset.de.replace(r, '<b class="k-' + k + '">' + r + '</b>');
+      mRu.textContent = b.dataset.ru; mSay.setAttribute('data-say', b.dataset.de);
+      mgPlay();
+    }
+    mBtns.forEach(function(b){ b.addEventListener('click', function(){ mgSel(b); }); });
+    if(M) ScrollTrigger.create({trigger:mg, start:'top 75%', once:true, onEnter:mgPlay});
+  }
+
+  /* rep counter */
+  var rp = $('#reps');
+  if(rp){
+    var RW = ['eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf'];
+    var RR = ['один','два','три','четыре','пять','шесть','семь','восемь','девять','десять','одиннадцать','двенадцать'];
+    var rn = 0, rset = 1, rN = $('.rp-n', rp), rW = $('.rp-w', rp), rRu = $('.rp-ru', rp), rDots = $$('.rp-dots i', rp), rGo = $('.rp-go', rp), rGoT = $('.rp-go span', rp), rSet = $('.rp-set', rp), rArm = $('.rp-arm', rp);
+    function rShow(n, w, ru){
+      rN.textContent = n; rW.textContent = w; rRu.textContent = ru;
+      if(M) G.fromTo([rN, rW], {yPercent:60, opacity:0}, {yPercent:0, opacity:1, duration:.3, stagger:.05, ease:'back.out(2)'});
+    }
+    rGo.addEventListener('click', function(){
+      if(rn === 12){
+        rn = 0; rDots.forEach(function(i){ i.classList.remove('on'); });
+        if(rset === 3){ rset = 1; } else { rset++; }
+        rSet.innerHTML = 'Satz <b>' + rset + '</b> von 3'; rGoT.textContent = 'Ещё повтор';
+        rShow(0, 'Los!', 'Поехали!'); say('Los!'); return;
+      }
+      rn++;
+      rDots[rn - 1].classList.add('on');
+      rShow(rn, RW[rn - 1], RR[rn - 1]); say(RW[rn - 1]);
+      if(M){ G.killTweensOf(rArm); G.fromTo(rArm, {rotation:0}, {rotation:-105, svgOrigin:'62 86', duration:.22, yoyo:true, repeat:1, ease:'power2.out'}); }
+      if(rn === 12){
+        if(rset === 3){ rSet.innerHTML = 'Training fertig! <b>Gut gemacht.</b>'; rGoT.textContent = 'Сначала'; }
+        else { rSet.innerHTML = 'Satz fertig! <b>Pause.</b>'; rGoT.textContent = 'Noch ein Satz'; }
+        if(M) G.fromTo(rSet, {scale:.8}, {scale:1, duration:.4, ease:'back.out(3)'});
+      }
+    });
+  }
+
+  /* bin or habe sorter */
+  var so = $('#sorter');
+  if(so){
+    var SO = [['laufen','бегать','s','gelaufen'],['trainieren','тренироваться','h','trainiert'],['schwimmen','плавать','s','geschwommen'],['Gewichte heben','поднимать веса','h','Gewichte gehoben'],['Rad fahren','кататься на велосипеде','s','Rad gefahren'],['sich dehnen','растягиваться','h','mich gedehnt'],['gehen','идти','s','gegangen'],['duschen','принимать душ','h','geduscht'],['kommen','приходить','s','gekommen'],['schwitzen','потеть','h','geschwitzt']];
+    var si = 0, busy = false, soCard = $('.so-card', so), soW = $('.so-w', so), soRu = $('.so-ru', so), soN = $('.so-n', so), soSay = $('.so-say', so), soWhy = $('.so-why', so), soBins = $$('.so-bin', so), soAgain = $('.so-again', so);
+    function soDraw(){
+      var x = SO[si]; soW.textContent = x[0]; soRu.textContent = x[1]; soN.textContent = (si + 1) + '/' + SO.length; soSay.setAttribute('data-say', x[0]); soSay.hidden = false;
+      if(M) G.fromTo(soCard, {y:-24, opacity:0, scale:.92}, {y:0, opacity:1, scale:1, duration:.4, ease:'back.out(2)', clearProps:'transform,opacity'});
+    }
+    function soEnd(){
+      soW.textContent = 'Готово'; soRu.textContent = 'Переместился: bin. Остальное: habe.'; soN.textContent = SO.length + '/' + SO.length; soSay.hidden = true;
+      soBins.forEach(function(b){ b.disabled = true; }); soAgain.parentNode.hidden = false;
+      if(M) G.fromTo(soCard, {scale:.85, opacity:0}, {scale:1, opacity:1, duration:.45, ease:'back.out(2)', clearProps:'transform,opacity'});
+    }
+    soBins.forEach(function(b){
+      b.addEventListener('click', function(){
+        if(busy || si >= SO.length) return;
+        var x = SO[si], ok = b.dataset.v === x[2], aux = x[2] === 's' ? 'bin' : 'habe';
+        if(!ok){
+          soCard.classList.add('bad'); soWhy.classList.add('bad');
+          soWhy.textContent = x[2] === 's' ? 'Тут ты перемещаешься из точки А в точку Б. Значит bin.' : 'Тут ты никуда не переместился. Значит habe.';
+          if(M) G.fromTo(soCard, {x:-10}, {x:0, duration:.5, ease:'elastic.out(1,.3)', clearProps:'transform'});
+          return;
+        }
+        soCard.classList.remove('bad'); soWhy.classList.remove('bad');
+        soWhy.textContent = 'Ich ' + aux + ' ' + x[3] + '.';
+        say('Ich ' + aux + ' ' + x[3] + '.');
+        var chip = d.createElement('span'); chip.textContent = aux + ' ' + x[3]; $('.so-list', b).appendChild(chip);
+        var cnt = $('.so-cnt', b); cnt.textContent = +cnt.textContent + 1;
+        si++;
+        function next(){ busy = false; if(si >= SO.length) soEnd(); else soDraw(); }
+        if(M){
+          busy = true;
+          var cr = soCard.getBoundingClientRect(), br = b.getBoundingClientRect();
+          G.to(soCard, {x:(br.left + br.width / 2) - (cr.left + cr.width / 2), y:(br.top + br.height / 2) - (cr.top + cr.height / 2), scale:.2, opacity:0, duration:.45, ease:'power2.in', onComplete:next});
+          G.fromTo(chip, {scale:0}, {scale:1, duration:.35, delay:.4, ease:'back.out(3)'});
+          G.fromTo(cnt, {scale:1.6}, {scale:1, duration:.4, delay:.4, ease:'back.out(3)'});
+        } else next();
+      });
+    });
+    soAgain.addEventListener('click', function(){
+      si = 0; soAgain.parentNode.hidden = true; soWhy.textContent = '';
+      soBins.forEach(function(b){ b.disabled = false; $('.so-list', b).innerHTML = ''; $('.so-cnt', b).textContent = '0'; });
+      soDraw();
+    });
+  }
+
+  /* contract calendar */
+  var cal = $('#cal');
+  if(cal){
+    var cms = $$('.cal-yr:not(.cal-next) .cm', cal), cms2 = $$('.cal-next .cm', cal), cNext = $('.cal-next', cal), cRes = $('.cal-res', cal), cBtns = $$('.cal-btns .opt', cal), cT = [], cFilled = false;
+    function cLater(fn, ms){ if(M) cT.push(setTimeout(fn, ms)); else fn(); }
+    function cFill(){ if(cFilled) return; cFilled = true; cms.forEach(function(c, i){ cLater(function(){ c.classList.add('on'); }, i * 90); }); }
+    whenVisible(cal, cFill, null, .35);
+    cBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        cT.forEach(clearTimeout); cT = []; cFilled = true;
+        var m = +b.dataset.m, late = m === 11;
+        cBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+        $$('.env', cal).forEach(function(e){ e.parentNode.removeChild(e); });
+        cms.forEach(function(c){ c.classList.remove('ok'); c.classList.add('on'); });
+        cms2.forEach(function(c){ c.classList.remove('late'); });
+        var env = d.createElement('span'); env.className = 'env'; env.innerHTML = '<svg class="ic"><use href="#i-mail"/></svg>'; cms[m].appendChild(env);
+        if(M) G.from(env, {y:-34, scale:0, duration:.45, ease:'back.out(2)'});
+        var de, ru;
+        if(late){
+          de = 'Zu spät. Der Vertrag verlängert sich automatisch um zwölf Monate.'; ru = 'Поздно. Договор сам продлился ещё на 12 месяцев.';
+          cNext.hidden = false; if(M) G.from(cNext, {y:16, opacity:0, duration:.35, clearProps:'transform,opacity'});
+          cms2.forEach(function(c, i){ cLater(function(){ c.classList.add('late'); }, 350 + i * 70); });
+        } else {
+          de = 'Der Vertrag endet am 31. Dezember.'; ru = 'Договор заканчивается 31 декабря. Успел.';
+          cNext.hidden = true; cLater(function(){ cms[11].classList.add('ok'); }, 300);
+        }
+        cRes.hidden = false; $('.de', cRes).textContent = de; $('.ru', cRes).textContent = ru; $('.say', cRes).setAttribute('data-say', de);
+        if(M) G.from(cRes, {y:12, opacity:0, duration:.35, clearProps:'transform,opacity'});
+      });
+    });
+  }
+
+  /* streak scene */
+  var stk = $('.stk');
+  if(stk && M){
+    var sn = $('.stk-n', stk), so2 = {v:0};
+    sn.textContent = '0';
+    var ktl = G.timeline({scrollTrigger:{trigger:stk, start:'top 80%', once:true}});
+    ktl.to(so2, {v:200, duration:1.2, ease:'power2.out', onUpdate:function(){ sn.textContent = Math.round(so2.v); }})
+       .from('.stk-vs', {scale:0, rotation:-90, duration:.4, ease:'back.out(2.5)'}, .6)
+       .from('.stk-b.them', {scale:0, transformOrigin:'0% 100%', duration:.4, ease:'back.out(2)'}, 1)
+       .from('.stk-b.me', {scale:0, transformOrigin:'100% 100%', duration:.35, ease:'back.out(2)'}, 1.5)
+       .from('.stk-cap', {y:12, opacity:0, duration:.35}, 1.8);
+    G.to('.stk-fl', {scale:1.12, rotation:4, transformOrigin:'50% 100%', duration:.5, repeat:-1, yoyo:true, ease:'sine.inOut'});
+    G.to('.stk-b.me i', {y:-6, duration:.3, stagger:.12, repeat:-1, yoyo:true, ease:'sine.inOut'});
+  }
+
+  /* headings: words rise, then the split is undone */
+  if(M && window.SplitText){
+    $$('main .t').forEach(function(h){
+      try{
+        var sp = new SplitText(h, {type:'words'});
+        G.from(sp.words, {y:'0.5em', opacity:0, duration:.6, stagger:.06, ease:'power3.out', scrollTrigger:{trigger:h, start:'top 88%', once:true}, onComplete:function(){ sp.revert(); }});
+      }catch(e){}
+    });
+  }
+
+  /* hero objects drift on scroll */
+  if(M) G.to('.hero .objs', {yPercent:-10, ease:'none', scrollTrigger:{trigger:'#hero', start:'top top', end:'bottom top', scrub:true}});
 
   /* letter swap */
   function swap(el, txt){
